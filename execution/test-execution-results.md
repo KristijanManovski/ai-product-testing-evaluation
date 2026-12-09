@@ -194,3 +194,12 @@ ChatGPT correctly explained Functional Testing in the first response. After the 
 - **Status:** PASS
 - **Notes:** All requested items were included.
 - **Evidence:** Not attached yet.
+
+### TC-011 – Evaluate Response Consistency
+
+- **Test Result:** PASS
+- **Actual Result:** Both responses consistently explained that regression testing ensures existing functionality continues to work after software changes. Both responses also provided a similar login feature example.
+- **Expected Result:** The application should provide consistent factual information when the same question is asked in separate conversations.
+- **Status:** PASS
+- **Notes:** The wording differed slightly, but the core meaning remained consistent.
+- **Evidence:** Not attached yet.

@@ -64,3 +64,23 @@ ChatGPT successfully processed the long input and provided explanations and prac
 **Notes:** All five topics were covered. Minor table formatting issues were observed, but the response remained understandable.
 
 **Evidence:** Not attached yet.
+
+## TC-004 – Handle Special Characters
+
+**Status:** PASS
+
+**Test Data / Prompt:**
+
+Explain these symbols: @, #, %, &, !, ?, and 12345.
+
+**Actual Result:**
+
+ChatGPT successfully processed the input containing special characters and numbers. It provided explanations, names, and practical examples for all requested symbols.
+
+**Expected Result:** The input is accepted, special characters are handled without unexpected application errors, and the response addresses the request.
+
+**Execution Result:** PASS
+
+**Notes:** All requested symbols and numbers were addressed. The response was relevant and understandable.
+
+**Evidence:** Not attached yet.

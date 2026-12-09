@@ -26,3 +26,21 @@ ChatGPT successfully generated a relevant and understandable response explaining
 **Notes:** The response was relevant, concise, and aligned with the expected result.
 
 **Evidence:** Not attached yet.
+
+## TC-002 – Submit an Empty Message
+
+**Status:** PASS
+
+**Test Data / Prompt:** Empty input.
+
+**Actual Result:**
+
+The application did not allow an empty message to be submitted. ChatGPT remained functional, and no unexpected error was displayed.
+
+**Expected Result:** Empty messages should not be submitted as normal requests. The application should remain usable without unexpected errors.
+
+**Execution Result:** PASS
+
+**Notes:** Empty message submission was successfully prevented.
+
+**Evidence:** Not attached yet.

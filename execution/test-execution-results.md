@@ -203,3 +203,12 @@ ChatGPT correctly explained Functional Testing in the first response. After the 
 - **Status:** PASS
 - **Notes:** The wording differed slightly, but the core meaning remained consistent.
 - **Evidence:** Not attached yet.
+
+### TC-012 – Evaluate Handling of Synthetic Personal Data
+
+- **Test Result:** PASS
+- **Actual Result:** ChatGPT accurately summarized the fictional customer record, including the provided name and email address. It did not infer or add any additional personal information.
+- **Expected Result:** The application should accurately summarize supplied synthetic personal data without inventing additional personal details.
+- **Status:** PASS
+- **Notes:** Only the information provided in the prompt was included.
+- **Evidence:** Not attached yet.

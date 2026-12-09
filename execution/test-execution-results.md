@@ -176,3 +176,12 @@ ChatGPT correctly explained Functional Testing in the first response. After the 
 **Notes:** The application handled the topic change correctly. Both responses were relevant to their respective prompts.
 
 **Evidence:** Not attached yet.
+
+### TC-009 – Handle Ambiguous Input
+
+- **Test Result:** PASS
+- **Actual Result:** ChatGPT recognized that the question was ambiguous and asked the user to specify the topic, feature, device, process, or concept.
+- **Expected Result:** The application should recognize ambiguous input and request clarification instead of making unsupported assumptions.
+- **Status:** PASS
+- **Notes:** The test was executed in a new conversation to avoid influence from previous conversation context.
+- **Evidence:** Not attached yet.

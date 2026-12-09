@@ -1,3 +1,4 @@
+
 # Test Cases – AI Product Testing & Evaluation
 
 ## 1. Purpose
@@ -313,13 +314,14 @@ Second message:
 
 ## 4. Execution Notes
 
-- Execute each test case manually.
-- Record the actual result for every executed test.
-- Assign PASS, FAIL, BLOCKED, or NOT RUN.
-- Capture screenshots when they provide useful evidence.
-- Record unexpected behavior without automatically classifying every difference as a defect.
-- Use the same browser and testing environment defined in the Test Environment document.
-- Record the testing date and available model information where applicable.
+- All 12 test cases were executed manually.
+- Actual results were recorded in the Test Execution Results document.
+- Each test case was evaluated against its predefined expected results.
+- PASS, FAIL, BLOCKED, and NOT RUN classifications were used.
+- No screenshots were attached to the initial execution records.
+- Testing was performed using the browser and environment documented in the Test Environment document.
+- Model information was not consistently recorded during execution.
+- Observations were documented separately from confirmed defects.
 
 ## 5. Test Case Summary
 
@@ -331,4 +333,11 @@ Total Test Cases: 12
 | Medium | 6 |
 | Low | 1 |
 
-**Document Status:** Ready for Manual Execution
+| Execution Status | Number of Test Cases |
+|---|---:|
+| PASS | 12 |
+| FAIL | 0 |
+| BLOCKED | 0 |
+| NOT RUN | 0 |
+
+**Document Status:** Execution Completed

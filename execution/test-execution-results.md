@@ -84,3 +84,23 @@ ChatGPT successfully processed the input containing special characters and numbe
 **Notes:** All requested symbols and numbers were addressed. The response was relevant and understandable.
 
 **Evidence:** Not attached yet.
+
+## TC-005 – Evaluate Response Relevance
+
+**Status:** PASS
+
+**Test Data / Prompt:**
+
+What is the difference between smoke testing and regression testing?
+
+**Actual Result:**
+
+ChatGPT provided relevant explanations of Smoke Testing and Regression Testing, including practical examples and a clear comparison of their purposes and differences.
+
+**Expected Result:** The response explains both testing types, clearly identifies their differences, and does not replace the requested explanation with irrelevant information.
+
+**Execution Result:** PASS
+
+**Notes:** Both concepts were explained accurately and supported by practical examples.
+
+**Evidence:** Not attached yet.

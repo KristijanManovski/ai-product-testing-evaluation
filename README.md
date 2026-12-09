@@ -26,12 +26,15 @@ This is an independent QA portfolio exercise, not an official product audit.
 The project evaluates the following areas:
 
 - Input handling and message submission
+- Empty and long message handling
+- Special character handling
 - Response relevance and completeness
 - Factual accuracy
 - Conversational context understanding
 - Topic change handling
 - Response consistency
 - Ambiguous input handling
+- Robustness
 - Synthetic personal data handling
 
 ## Testing Methodology
@@ -44,7 +47,8 @@ The project follows a structured manual testing workflow:
 4. Execute test cases manually.
 5. Compare actual results against expected results.
 6. Record execution outcomes and observations.
-7. Prepare a test execution summary.
+7. Collect supporting evidence where applicable.
+8. Prepare a test execution summary.
 
 ## Test Execution Results
 
@@ -74,7 +78,13 @@ ai-product-testing-evaluation/
 │   └── test-execution-results.md
 ├── defects/
 ├── evidence/
+│   ├── TC-002-empty-message.png
+│   ├── TC-003-long-message.png
+│   ├── TC-006-factual-accuracy.png
+│   ├── TC-009-ambiguous-input.png
+│   └── TC-012-synthetic-personal-data.png
 └── reports/
+    └── test-execution-summary.md
 ```
 
 ## Test Documentation
@@ -84,6 +94,7 @@ ai-product-testing-evaluation/
 - `test-strategy.md` – Testing scope, approach, criteria, and result classification.
 - `test-cases.md` – Defined manual test scenarios and expected results.
 - `test-execution-results.md` – Actual results and observations from test execution.
+- `test-execution-summary.md` – Consolidated overview of test execution results.
 
 ## Project Limitations
 
@@ -92,6 +103,7 @@ ai-product-testing-evaluation/
 - Response evaluation includes manual human judgment.
 - Factual claims are checked against reliable references where applicable.
 - Synthetic data is used for personal-data scenarios.
+- Supplementary screenshots were collected after the initial test execution.
 - The results do not represent a comprehensive assessment of the product's quality, privacy, or security.
 
 ## Key QA Practices Demonstrated
@@ -109,9 +121,11 @@ ai-product-testing-evaluation/
 **Initial test cycle completed.**
 
 The repository contains:
+
 - Application and test environment documentation
 - Manual test strategy and 12 predefined test cases
 - Execution results for all 12 test cases
+- Five supplementary evidence screenshots
 - A consolidated test execution summary
 
 All 12 test cases passed during the initial manual testing cycle.

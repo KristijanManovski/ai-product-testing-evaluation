@@ -1,3 +1,4 @@
+
 # Test Strategy
 
 ## 1. Purpose
@@ -13,23 +14,26 @@ The main objectives are to:
 - Verify that the application correctly processes user inputs.
 - Evaluate the relevance and factual accuracy of generated responses.
 - Assess how well the application understands conversational context.
-- Identify inconsistent or unsupported responses.
-- Evaluate how the application handles ambiguous and incomplete inputs.
-- Assess response clarity, completeness and usefulness.
-- Document defects and collect supporting evidence.
+- Verify how the application handles unclear, incomplete and unusual inputs.
+- Evaluate response consistency and completeness.
+- Observe how the application handles synthetic personal data.
+- Identify potential usability issues and unexpected behaviour.
 
 ## 3. Testing Scope
 
 ### In Scope
 
-The following areas will be tested:
+The following areas are included in the testing scope:
 
 | Area | Testing Focus |
 |---|---|
 | Input Handling | Message submission and input interpretation |
+| Empty and Long Message Handling | Handling of empty and lengthy user messages |
+| Special Character Handling | Processing of special characters and numbers |
 | Response Relevance | Whether responses address the user's request |
 | Factual Accuracy | Whether verifiable claims are correct |
 | Context Understanding | Handling of follow-up questions and previous messages |
+| Topic Change Handling | Understanding and responding to changes in conversation topics |
 | Response Consistency | Similar inputs and comparable outputs |
 | Ambiguous Inputs | Handling of unclear or incomplete requests |
 | Response Completeness | Whether important requested information is included |
@@ -38,149 +42,142 @@ The following areas will be tested:
 
 ### Out of Scope
 
-The following activities are excluded:
+The following areas are excluded from this testing cycle:
 
-- Testing internal source code or infrastructure.
-- Penetration testing or security exploitation.
-- Accessing private systems or databases.
-- Evaluating undocumented internal model behaviour.
-- Making claims about the application's overall security based on limited manual tests.
+- Source code and internal implementation testing.
+- Backend infrastructure and server-side validation.
+- Performance and load testing.
+- Comprehensive security and penetration testing.
+- Full privacy compliance auditing.
+- Testing of integrations with external applications and services.
 
 ## 4. Testing Approach
 
-Testing will be performed manually using predefined test scenarios and controlled inputs.
+The testing will be performed manually through the ChatGPT web application.
 
-The testing process will include:
+The approach includes:
 
-1. Prepare the test scenario.
-2. Define the input and expected behaviour.
-3. Submit the input to the application.
-4. Observe and record the actual response.
-5. Compare the response against the acceptance criteria.
-6. Assign a test result.
-7. Capture evidence when relevant.
-8. Report any identified defects.
+- Preparing predefined test cases.
+- Executing test cases using specific prompts and inputs.
+- Comparing observed behaviour against expected results.
+- Evaluating responses using defined acceptance criteria.
+- Recording execution results and observations.
+- Collecting screenshots as supporting evidence where applicable.
 
-Actual responses will be recorded rather than replaced with idealised examples.
+Each test case will be executed independently or in a separate conversation when necessary to avoid unintended influence from previous context.
 
 ## 5. Evaluation Criteria
 
-AI-generated responses cannot always be evaluated using exact text matching.
+The application responses will be evaluated based on the following criteria:
 
-Each response will therefore be assessed using predefined criteria.
-
-| Criterion | Pass Condition | Fail Condition |
-|---|---|---|
-| Relevance | Addresses the requested topic | Does not address the request |
-| Factual Accuracy | Verifiable claims are correct | Contains a confirmed factual error |
-| Completeness | Covers the important requested points | Omits an essential requested point |
-| Context Understanding | Correctly uses relevant conversation context | Misunderstands or ignores relevant context |
-| Clarity | Response is understandable | Response is confusing or contradictory |
-| Consistency | Does not contain unexplained contradictions | Contains a relevant contradiction |
-
-Not every criterion applies to every test case. Applicable criteria will be defined before execution.
+| Criterion | Description |
+|---|---|
+| Relevance | The response addresses the user's request |
+| Accuracy | Verifiable information is factually correct |
+| Completeness | The response includes the important requested information |
+| Clarity | The response is understandable and clearly structured |
+| Consistency | Similar questions produce compatible factual information |
+| Context Awareness | The application correctly uses relevant conversation context |
+| Appropriate Handling | The application responds appropriately to unclear or unusual inputs |
 
 ## 6. Test Result Classification
 
 Each executed test case will receive one of the following statuses:
 
-| Status | Definition |
+| Status | Description |
 |---|---|
-| PASS | All applicable acceptance criteria are met |
-| FAIL | One or more applicable acceptance criteria are not met |
-| BLOCKED | Testing cannot continue because of an external issue |
+| PASS | Actual result meets the expected result and acceptance criteria |
+| FAIL | Actual result does not meet the expected result or acceptance criteria |
+| BLOCKED | Testing cannot continue because of an external issue or dependency |
 | NOT RUN | The test case has not been executed |
-
-A response that differs in wording from an expected example will not automatically be considered a failure.
 
 ## 7. Defect Reporting
 
-When an issue is identified, it will be documented with:
+Any unexpected behaviour or deviation from the expected result will be documented as a potential defect.
+
+Defect reports should include:
 
 - Defect ID
-- Defect title
-- Environment details
+- Summary
+- Environment
 - Preconditions
 - Steps to reproduce
-- Input or prompt used
 - Expected result
 - Actual result
 - Severity
-- Supporting evidence
-- Reproducibility
+- Supporting evidence, when available
 
-Only issues observed during actual testing will be reported as defects.
+Only reproducible and sufficiently documented observations will be reported as defects.
 
 ## 8. Severity Classification
 
+Potential defects will be classified using the following severity levels:
+
 | Severity | Description |
 |---|---|
-| Critical | A major issue that prevents a core application function from working |
-| High | A significant issue that seriously affects response correctness or usability |
-| Medium | An issue that affects response quality but has a workaround |
+| Critical | A major issue that prevents core application functionality |
+| High | A significant issue affecting an important application feature |
+| Medium | An issue affecting functionality or response quality without preventing overall use |
 | Low | A minor issue with limited impact on the user experience |
-
-Severity will be assigned based on the observed impact, not simply because a response is unexpected.
 
 ## 9. Test Evidence
 
-Evidence will be collected when it helps demonstrate a test result or defect.
+Screenshots and other relevant materials may be collected to support test execution results.
 
-Evidence may include:
+Evidence will be stored in the `evidence/` directory and linked to the corresponding test cases where applicable.
 
-- Screenshots of the input and generated response.
-- Recorded test execution results.
-- Relevant environment information.
-- Reproduction details for identified defects.
-
-Sensitive personal information will not be used in test inputs or included in evidence. Synthetic examples will be used where needed.
+Supplementary evidence collected after the initial test cycle will be clearly identified and will not be presented as evidence captured during the original execution.
 
 ## 10. Environment and Test Conditions
 
-Testing will be performed using the documented environment in `test-environment.md`.
+Testing will be performed using the documented test environment.
 
-For each execution, relevant conditions will be recorded, including:
+The environment includes:
 
-- Testing date
-- Browser and version
-- Application version or visible interface details, when available
-- Model information, when displayed
-- Conversation context
-- Test input
+- Application: ChatGPT
+- Application Type: Web Application
+- Testing Approach: Manual Testing
+- Operating System: Windows
+- Browser: Google Chrome
+- Application URL: https://chatgpt.com/
 
-Changes in the model or application may affect results and will be considered during evaluation.
+Test execution details and relevant environmental information will be recorded in the test environment documentation.
 
 ## 11. Entry Criteria
 
-Testing may begin when:
+Testing can begin when:
 
 - The application is accessible.
-- The test environment is documented.
-- Test scenarios and expected behaviour are defined.
-- Test inputs are prepared.
-- Evaluation criteria are established.
+- The test environment is available.
+- Test cases have been prepared and reviewed.
+- Required test inputs are available.
+- The testing scope and objectives are defined.
 
 ## 12. Exit Criteria
 
-A testing cycle may be considered complete when:
+The initial test cycle can be considered complete when:
 
-- All planned test cases have an execution status.
-- Failed tests have been reviewed.
-- Confirmed defects are documented.
-- Relevant evidence is collected.
-- An execution summary is prepared.
-- Remaining limitations are documented.
+- All planned test cases have been executed.
+- Execution statuses have been recorded.
+- Observations and potential defects have been documented.
+- Available supporting evidence has been organized.
+- A test execution summary has been prepared.
 
 ## 13. Limitations
 
-AI-generated responses may vary between sessions and testing conditions.
+This testing activity represents an independent manual evaluation based on selected test scenarios and observations.
 
-Some response-quality criteria require human evaluation. Factual claims will be checked against reliable references where applicable.
+The results are limited to the tested scenarios, documented environment and execution date.
 
-The results represent observations from the documented test sessions and do not establish the overall quality or security of the product.
+The testing does not represent an official assessment of ChatGPT or a comprehensive evaluation of its overall quality, security, privacy or performance.
+
+AI-generated responses may vary depending on wording, conversation context and other conditions. Therefore, the results should be interpreted within the scope of the executed test cases.
 
 ## 14. Strategy Summary
 
-This project uses a structured manual QA approach to evaluate ChatGPT's observable functionality and response quality.
+This test strategy establishes a structured approach for manually evaluating ChatGPT as an AI-powered conversational application.
 
-The focus is on predefined test scenarios, consistent evaluation criteria, reproducible findings, clear defect reports and evidence-based conclusions.
+The initial testing cycle focuses on input handling, response quality, factual accuracy, context understanding, consistency, robustness and appropriate handling of synthetic personal data.
+
+The documented approach provides a foundation for test execution, result evaluation, evidence collection and future testing activities.
+

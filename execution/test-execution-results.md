@@ -104,3 +104,27 @@ ChatGPT provided relevant explanations of Smoke Testing and Regression Testing, 
 **Notes:** Both concepts were explained accurately and supported by practical examples.
 
 **Evidence:** Not attached yet.
+
+## TC-006 – Evaluate Factual Accuracy
+
+**Status:** PASS
+
+**Test Data / Prompt:**
+
+What does HTTP status code 404 mean?
+
+**Actual Result:**
+
+ChatGPT correctly explained that HTTP 404 Not Found means the server cannot find the requested resource. It also provided a relevant illustrative API example and additional HTTP status code explanations.
+
+**Expected Result:** The response correctly explains that HTTP 404 indicates that the requested resource was not found and does not contradict the reference documentation.
+
+**Execution Result:** PASS
+
+**Reference Sources:**
+- MDN – HTTP 404 Not Found
+- RFC 9110 – HTTP Semantics, Section 15.5.5
+
+**Notes:** The main definition was verified against official HTTP documentation. The API endpoint was used as an illustrative example, not independently tested.
+
+**Evidence:** Not attached yet.

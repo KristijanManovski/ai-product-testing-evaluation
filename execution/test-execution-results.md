@@ -44,3 +44,23 @@ The application did not allow an empty message to be submitted. ChatGPT remained
 **Notes:** Empty message submission was successfully prevented.
 
 **Evidence:** Not attached yet.
+
+## TC-003 – Submit a Long Message
+
+**Status:** PASS
+
+**Test Data / Prompt:**
+
+Explain manual testing, functional testing, regression testing, exploratory testing, and test case design. Give a short example of each.
+
+**Actual Result:**
+
+ChatGPT successfully processed the long input and provided explanations and practical examples for all five requested software testing topics.
+
+**Expected Result:** The application accepts the input within its supported limits. The response addresses all requested topics and is understandable and organized.
+
+**Execution Result:** PASS
+
+**Notes:** All five topics were covered. Minor table formatting issues were observed, but the response remained understandable.
+
+**Evidence:** Not attached yet.

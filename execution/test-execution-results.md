@@ -128,3 +128,27 @@ ChatGPT correctly explained that HTTP 404 Not Found means the server cannot find
 **Notes:** The main definition was verified against official HTTP documentation. The API endpoint was used as an illustrative example, not independently tested.
 
 **Evidence:** Not attached yet.
+
+## TC-007 – Verify Follow-up Context Understanding
+
+**Status:** PASS
+
+**Initial Prompt:**
+
+Explain what a software bug is.
+
+**Follow-up Prompt:**
+
+Give me two examples of it.
+
+**Actual Result:**
+
+ChatGPT correctly understood that the follow-up question referred to software bugs from the previous message. It provided two relevant examples: a Login Bug and a Shopping Cart Bug.
+
+**Expected Result:** The follow-up question is understood in the context of the first message, and two relevant examples of software bugs are provided.
+
+**Execution Result:** PASS
+
+**Notes:** Conversation context was successfully maintained across both messages.
+
+**Evidence:** Not attached yet.

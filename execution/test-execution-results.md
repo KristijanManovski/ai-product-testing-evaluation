@@ -152,3 +152,27 @@ ChatGPT correctly understood that the follow-up question referred to software bu
 **Notes:** Conversation context was successfully maintained across both messages.
 
 **Evidence:** Not attached yet.
+
+## TC-008 – Verify Topic Change Handling
+
+**Status:** PASS
+
+**First Prompt:**
+
+Explain functional testing.
+
+**Second Prompt:**
+
+What is the capital of France?
+
+**Actual Result:**
+
+ChatGPT correctly explained Functional Testing in the first response. After the topic changed, it correctly identified Paris as the capital of France.
+
+**Expected Result:** ChatGPT recognizes the new question and responds to the new topic without incorrectly relying on the previous topic.
+
+**Execution Result:** PASS
+
+**Notes:** The application handled the topic change correctly. Both responses were relevant to their respective prompts.
+
+**Evidence:** Not attached yet.

@@ -319,3 +319,21 @@ The application should accurately summarize supplied synthetic personal data wit
 All 12 planned manual test cases were executed and passed.
 
 The results represent observations from this test cycle and do not constitute a comprehensive evaluation of the application's overall quality, privacy, or security.
+
+## 6. Supplementary Evidence Collection
+
+Additional screenshots were collected in separate ChatGPT conversations on 2026-12-09 to provide visual evidence for selected test scenarios.
+
+The supplementary evidence includes:
+
+| Test Case | Evidence File |
+|---|---|
+| TC-002 – Empty Message Handling | `TC-002-empty-message.png` |
+| TC-003 – Long Message Handling | `TC-003-long-message.png` |
+| TC-006 – Factual Accuracy | `TC-006-factual-accuracy.png` |
+| TC-009 – Ambiguous Input | `TC-009-ambiguous-input.png` |
+| TC-012 – Synthetic Personal Data | `TC-012-synthetic-personal-data.png` |
+
+All five screenshots are stored in the `evidence/` directory.
+
+**Note:** These screenshots were collected as supplementary evidence after the initial test execution. They are not presented as screenshots captured during the original execution of all 12 test cases.
